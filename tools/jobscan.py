@@ -5,7 +5,7 @@ Sources:
   indeed  Indeed via JobSpy (works from a residential IP; LinkedIn and Google
           return 429 without a proxy, so they are not enabled by default)
   feeds   Remotive, Arbeitnow, Jobicy, RemoteOK public JSON
-  nepal   merojob.com keyword search (employment, not freelance)
+  mero    merojob.com keyword search (employment, not freelance)
   gh      GitHub repos that added "remotion" recently (buyer signal, not jobs)
 
 Usage:
@@ -141,7 +141,7 @@ def mero_url(it):
 
 
 def src_mero(terms, days, limit):
-    """merojob.com public JSON API. Employment only - there is no Nepali freelance board."""
+    """merojob.com public JSON API. Employment only - this site has no freelance board."""
     out = []
     for t in terms:
         try:
